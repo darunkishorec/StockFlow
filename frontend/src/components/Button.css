@@ -1,0 +1,75 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border: none;
+  border-radius: var(--radius-md);
+  font-weight: var(--font-weight-medium);
+  cursor: pointer;
+  transition: background 0.15s, box-shadow 0.15s, opacity 0.15s;
+  font-size: 13.5px;
+  white-space: nowrap;
+  font-family: inherit;
+  line-height: 1;
+  letter-spacing: -0.01em;
+}
+
+.btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+/* Sizes */
+.btn-small  { padding: 6px 12px; font-size: 12.5px; }
+.btn-medium { padding: 9px 16px; }
+.btn-large  { padding: 11px 22px; font-size: 14.5px; }
+
+.btn-icon-only         { padding: 8px; aspect-ratio: 1; }
+.btn-icon-only.btn-small { padding: 6px; }
+
+/* Variants */
+.btn-primary {
+  background: var(--indigo-600);
+  color: #fff;
+  box-shadow: 0 1px 2px rgba(79,70,229,.25);
+}
+.btn-primary:hover:not(:disabled) {
+  background: var(--indigo-700);
+  box-shadow: 0 2px 6px rgba(79,70,229,.35);
+}
+
+.btn-secondary {
+  background: var(--color-surface);
+  color: var(--color-text-primary);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-xs);
+}
+.btn-secondary:hover:not(:disabled) {
+  background: var(--slate-50);
+  border-color: var(--color-border-strong);
+}
+
+.btn-ghost {
+  background: transparent;
+  color: var(--color-text-secondary);
+}
+.btn-ghost:hover:not(:disabled) {
+  background: var(--slate-100);
+  color: var(--color-text-primary);
+}
+
+.btn-danger {
+  background: transparent;
+  color: var(--red-600);
+}
+.btn-danger:hover:not(:disabled) {
+  background: var(--red-50);
+  color: var(--red-700);
+}
+
+.btn svg {
+  width: 15px;
+  height: 15px;
+  flex-shrink: 0;
+}

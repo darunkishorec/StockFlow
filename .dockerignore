@@ -1,0 +1,26 @@
+# Ignore unnecessary files during Docker build
+target/
+!target/stockflow-1.0.0.jar
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Git
+.git/
+.gitignore
+
+# Documentation
+*.md
+!README.md
+
+# Frontend
+frontend/
+
+# Screenshots
+screenshots/
+
+# Misc
+.DS_Store
+Thumbs.db

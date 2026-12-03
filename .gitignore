@@ -1,0 +1,47 @@
+# ── Maven ──────────────────────────────────────────────────────
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# ── IDEs ───────────────────────────────────────────────────────
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+
+# ── Compiled artefacts ─────────────────────────────────────────
+*.class
+*.jar
+*.war
+*.ear
+
+# ── Logs ───────────────────────────────────────────────────────
+*.log
+*.txt
+backend.log
+test-*.txt
+
+# ── OS ─────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── Frontend ───────────────────────────────────────────────────
+frontend/node_modules/
+frontend/dist/
+
+# Local-only env files (may contain real secrets)
+.env
+.env.local
+frontend/.env.local
+frontend/.env
+
+# .env.production is tracked — it contains only a placeholder URL, no secrets.
+# Real production values must be set via the hosting platform's env var UI.
+
+# ── Misc ───────────────────────────────────────────────────────
+.playwright-mcp/

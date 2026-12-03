@@ -1,0 +1,43 @@
+.error-state {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 64px 24px;
+  text-align: center;
+  min-height: 320px;
+  box-shadow: var(--shadow-xs);
+}
+
+.error-icon {
+  width: 52px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--red-50);
+  border-radius: 14px;
+  color: var(--red-600);
+  margin-bottom: 16px;
+}
+
+.error-icon svg { width: 24px; height: 24px; }
+
+.error-title {
+  font-size: 16px;
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text-primary);
+  margin-bottom: 6px;
+  letter-spacing: -0.01em;
+}
+
+.error-message {
+  font-size: 13.5px;
+  color: var(--color-text-secondary);
+  max-width: 380px;
+  margin-bottom: 22px;
+  line-height: 1.6;
+}
